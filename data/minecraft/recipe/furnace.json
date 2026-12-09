@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "minecraft:stone_crafting_materials"
+    },
+    "$": {
+      "item": "minecraft:raw_copper_block"
+    },
+    "C":{
+        "item": "minecraft:coal"
+    }
+
+  },
+  "pattern": [
+    "###",
+    "#C#",
+    "#$#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:furnace"
+  }
+}

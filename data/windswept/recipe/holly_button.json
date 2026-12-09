@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "key": {
+    "#": {
+      "item": "minecraft:holly_planks"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "#",
+    "R"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:holly_button"
+  }
+}

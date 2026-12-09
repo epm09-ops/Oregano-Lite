@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "key": {
+    "#": {
+      "item": "minecraft:crimson_planks"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "#",
+    "R"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:crimson_button"
+  }
+}
