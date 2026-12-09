@@ -4,7 +4,7 @@
   "group": "wooden_button",
   "key": {
     "#": {
-      "item": "minecraft:maple_planks"
+      "item": "minecraft:maple_slab"
     },
     "R": {
       "item": "minecraft:redstone"

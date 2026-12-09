@@ -4,7 +4,7 @@
   "group": "wooden_pressure_plate",
   "key": {
     "#": {
-      "item": "minecraft:willow_planks"
+      "item": "minecraft:willow_slab"
     },
     "R": {
       "item": "minecraft:redstone"

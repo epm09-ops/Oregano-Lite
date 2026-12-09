@@ -4,7 +4,7 @@
   "group": "wooden_pressure_plate",
   "key": {
     "#": {
-      "item": "minecraft:rosewood_planks"
+      "item": "minecraft:rosewood_slab"
     },
     "R": {
       "item": "minecraft:redstone"

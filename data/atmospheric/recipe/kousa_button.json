@@ -4,7 +4,7 @@
   "group": "wooden_button",
   "key": {
     "#": {
-      "item": "minecraft:kousa_planks"
+      "item": "minecraft:kousa_slab"
     },
     "R": {
       "item": "minecraft:redstone"
