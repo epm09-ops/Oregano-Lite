@@ -1,7 +1,6 @@
 {
-  "replace": false,
+  "replace": true,
   "values": [
-    "#minecraft:is_savanna",
     "#minecraft:is_beach",
     "minecraft:desert",
     "atmospheric:scrubland",
