@@ -1,7 +1,7 @@
 data packs to make minecraft and modded minecraft objectively better. \
 sister pack of [Thyme](https://github.com/epm09-ops/Thyme). most changes correspond with Thyme, so it's basically required (because I say so).\
 \
-its "lite" because the full version is planned to be a full mod. the mod'll be kind of reminiscent of Dolt Mod How, sort of, but it'll have more drastic feature changes, like new worldgen, items and biomes for some of the featured mods. i have no plans to break the EULA. \
+its "lite" because the full version is planned to be a full mod. the mod'll be kind of reminiscent of Dolt Mod How, sort of, but it'll have more drastic feature changes, like new worldgen, items and biomes for some of the featured mods. \
 \
 credit to [team abnormals](https://www.teamabnormals.com), team galena, [silversmith mods](https://github.com/Silversmith-Mods), [hecco](https://github.com/Heccology) , raspberry flavored and resurvival (for inspiration) and others coming soon.\
 \
