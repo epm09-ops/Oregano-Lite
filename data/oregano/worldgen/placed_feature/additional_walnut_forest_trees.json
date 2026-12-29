@@ -5,7 +5,7 @@
     "features": [
       {
         "chance": 0.1,
-        "feature": "atmospheric:morado_bush_sand"
+        "feature": "atmospheric:trees_scrubland"
       }
     ]
   }
