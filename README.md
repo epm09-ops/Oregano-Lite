@@ -7,7 +7,10 @@ credit to [team abnormals](https://www.teamabnormals.com), team galena, [silvers
 \
 currently:\
 -changes the furnace recipe to make them slightly more expensive\
--makes the button and pressure plate recipes require redstone\
+-makes the button and pressure plate recipes require redstone \
+-removes ink sacks and glow ink sacks, replaced with blak dye and Alex's Caves biolumenescense (sorry cant spell) 
+-makes maps use black dye instead of compass (inspired by Remapped)\
+-makes Spruce Trees a lot taller (WIP)\
 -puts Windswept pinecones on Environmental pines (HUGE thx to Polaris!)\
 -makes Environmental plum trees drop cherries and use vanilla Cherry wood\
 -puts bountiful fares orange trees in Atmospheric laurel forests \
