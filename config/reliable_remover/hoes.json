@@ -11,6 +11,11 @@
    "oreganized:electrum_hoe", 
    "subterrous:wolfram_hoe",
    "minecraft:ink_sack",
-   "minecraft:glow_ink_sac"
+   "minecraft:glow_ink_sac",
+   "spelunkery.raw_magnetite_nugget",
+   "spelunkery.raw_magnetite",
+   "spelunkery.raw_magnetite_block",
+   "spelunkery.item_magnet",
+   "spelunkery.magnetic_compass"
   ]
 }
